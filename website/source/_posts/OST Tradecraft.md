@@ -1,5 +1,5 @@
 ---
-title: OST Tradecraft
+title: Tradecraft
 date: 2026-11-17 21:12:11
 tags:
   - OST
